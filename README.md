@@ -20,7 +20,7 @@ copy .env.example .env
   
 # Start development server
 npm run dev
-
+ 
 # Seed the database (first time)
 npm run seed
 ```
